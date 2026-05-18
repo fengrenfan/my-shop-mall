@@ -1,0 +1,57 @@
+/**
+ * 全局样式变量
+ */
+
+/* 颜色变量 */
+$uni-primary: #007AFF;
+$uni-success: #4CD964;
+$uni-warning: #FF9500;
+$uni-error: #FF3B30;
+$uni-info: #5AC8FA;
+
+/* 文字颜色 */
+$uni-text-color: #333333;
+$uni-text-color-inverse: #FFFFFF;
+$uni-text-color-grey: #999999;
+$uni-text-color-placeholder: #808080;
+$uni-text-color-disable: #C0C0C0;
+
+/* 背景颜色 */
+$uni-bg-color: #F8F8F8;
+$uni-bg-color-grey: #F5F5F5;
+$uni-bg-color-hover: #FAFAFA;
+$uni-bg-color-mask: rgba(0, 0, 0, 0.4);
+
+/* 边框颜色 */
+$uni-border-color: #E5E5E5;
+$uni-border-color-light: #F5F5F5;
+
+/* 尺寸变量 */
+$uni-font-size-sm: 24rpx;
+$uni-font-size-base: 28rpx;
+$uni-font-size-lg: 32rpx;
+$uni-font-size-xl: 36rpx;
+$uni-font-size-xxl: 42rpx;
+$uni-font-size-xxxl: 48rpx;
+
+/* 间距变量 */
+$uni-spacing-row-sm: 10rpx;
+$uni-spacing-row-base: 20rpx;
+$uni-spacing-row-lg: 30rpx;
+$uni-spacing-row-xl: 40rpx;
+
+$uni-spacing-col-sm: 8rpx;
+$uni-spacing-col-base: 16rpx;
+$uni-spacing-col-lg: 24rpx;
+$uni-spacing-col-xl: 32rpx;
+
+/* 圆角变量 */
+$uni-border-radius-sm: 4rpx;
+$uni-border-radius-base: 6rpx;
+$uni-border-radius-lg: 12rpx;
+$uni-border-radius-circle: 50%;
+
+/* 阴影变量 */
+$uni-shadow-sm: 0 2rpx 4rpx rgba(0, 0, 0, 0.1);
+$uni-shadow-base: 0 4rpx 8rpx rgba(0, 0, 0, 0.1);
+$uni-shadow-lg: 0 8rpx 16rpx rgba(0, 0, 0, 0.1);

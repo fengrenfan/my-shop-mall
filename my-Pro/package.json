@@ -1,0 +1,58 @@
+{
+  "name": "my-Pro",
+  "version": "1.0.0",
+  "description": "Uni-app小程序项目",
+  "main": "main.js",
+  "scripts": {
+    "dev": "uni",
+    "build": "uni build",
+    "serve": "uni serve",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "uni-app",
+    "vue",
+    "mini-program"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@dcloudio/uni-app": "^2.0.0",
+    "@dcloudio/uni-app-plus": "^2.0.0",
+    "@dcloudio/uni-components": "^2.0.0",
+    "@dcloudio/uni-h5": "^2.0.0",
+    "@dcloudio/uni-helper-json": "^1.0.13",
+    "@dcloudio/uni-mp-alipay": "^2.0.0",
+    "@dcloudio/uni-mp-baidu": "^2.0.0",
+    "@dcloudio/uni-mp-kuaishou": "^2.0.0",
+    "@dcloudio/uni-mp-lark": "^2.0.0",
+    "@dcloudio/uni-mp-qq": "^2.0.0",
+    "@dcloudio/uni-mp-toutiao": "^2.0.0",
+    "@dcloudio/uni-mp-weixin": "^2.0.0",
+    "@dcloudio/uni-quickapp-native": "^2.0.0",
+    "@dcloudio/uni-quickapp-webview": "^2.0.0",
+    "@vue/cli-plugin-babel": "^5.0.0",
+    "@vue/cli-service": "^5.0.0",
+    "vue": "^2.6.14"
+  },
+  "devDependencies": {
+    "@dcloudio/types": "^3.0.17",
+    "@dcloudio/uni-automator": "^2.0.0",
+    "@dcloudio/uni-migration": "^2.0.0",
+    "@dcloudio/vite-plugin-uni": "^2.0.0",
+    "@vue/cli-plugin-eslint": "~5.0.0",
+    "@vue/cli-plugin-router": "~5.0.0",
+    "@vue/cli-plugin-vuex": "~5.0.0",
+    "@vue/cli-plugin-typescript": "~5.0.0",
+    "@vue/eslint-config-typescript": "^9.1.0",
+    "eslint": "^8.22.0",
+    "eslint-plugin-vue": "^9.3.0",
+    "sass": "^1.56.0",
+    "typescript": "~4.5.5",
+    "vite": "^3.1.0",
+    "vue-template-compiler": "^2.6.14"
+  },
+  "uni-app": {
+    "scripts": {}
+  }
+}

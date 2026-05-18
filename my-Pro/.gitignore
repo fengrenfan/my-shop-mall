@@ -1,0 +1,31 @@
+# 平台工具
+platform-tools/
+platform-tools.zip
+
+# 信息文件
+dt_info/
+gs_info/
+gy_info/
+ha_info/
+hb_info/
+mg_info/
+nj_info/
+tpy_info/
+yd_info/
+yfd_info/
+yx_info/
+zy_info/
+
+# 文档
+git.docx
+15.研发与实施服务标准规范及BOM清单.docx
+
+# 代码库
+new_p/
+
+# 其他
+*.zip
+*.rar
+.DS_Store
+Thumbs.db
+node_modules/
